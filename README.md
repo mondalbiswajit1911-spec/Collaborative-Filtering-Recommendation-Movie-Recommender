@@ -10,7 +10,7 @@ Decomposes a sparse user–item rating matrix into dense latent-factor spaces us
 
 | File | Purpose |
 |------|---------|
-| `Movie_Recommender_Collaborative_Filtering.ipynb` | Single notebook — the entire project, end to end |
+| `Movie_Recommender_Collaborative_Filtering.ipynb` | Single notebook  — the entire project, end to end |
 | `Movie_Ratings.xlsx` | MovieLens input data (movies, users, ratings, citation sheets) |
 | `README.md` | This file |
 
@@ -19,7 +19,7 @@ Decomposes a sparse user–item rating matrix into dense latent-factor spaces us
 ## How it works (step by step, inside the notebook)
 
 1. **Load data** — read `Movie_Ratings.xlsx` (movies, users, ratings, citation sheets).
-2. **Exploratory Data Analysis** — rating distributions, ratings per user/movie, value counts.
+2. **Exploratory Data Analysis** — rating distributions, ratings per user/movie , value counts.
 3. **Data cleaning** — handle missing values, remove duplicate ratings, clamp ratings to [1, 5], filter to valid users/movies.
 4. **Build user–item rating matrix** — pivot users × movies; fill missing values with user mean / global mean.
 5. **Train / test split** — hold out 20% of observed ratings (stratified by rating) for evaluation.
